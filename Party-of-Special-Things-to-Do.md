@@ -1,2 +1,2 @@
--[ ] Modularize VGS
--[ ] Upvoting
+- [ ] Modularize VGS
+- [ ] Upvoting
